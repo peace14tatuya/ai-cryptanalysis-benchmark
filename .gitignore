@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+results/
+*.keras
+*.h5
+.DS_Store
+# 論文PDFはIEEEの著作物なので置かない
+*.pdf

@@ -1,0 +1,7 @@
+# pip install -r requirements.txt でも動かせるようにしておく（推奨は pip install -e ".[dev]"）
+numpy>=1.26
+pandas>=2.0
+matplotlib>=3.8
+nltk>=3.8
+tensorflow>=2.16
+keras>=3.0

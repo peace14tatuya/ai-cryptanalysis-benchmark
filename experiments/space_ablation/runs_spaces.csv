@@ -1,0 +1,7 @@
+spaces,run,seed,cipher,model,char_accuracy,disc_accuracy,space_baseline_disc,epochs_trained,train_time_sec,n_train,n_val,n_test,tensorflow
+yes,0,42,Vigenere,Attn_Seq2Seq,0.1342,63.6,100.0,10,461.6,7200,800,1000,2.22.0
+yes,0,42,Vigenere,Transformer,46.2613,100.0,100.0,10,130.7,7200,800,1000,2.22.0
+yes,0,42,Enigma_1,Attn_Seq2Seq,0.0,54.3,100.0,10,432.5,7200,800,1000,2.22.0
+yes,0,42,Enigma_1,Transformer,13.737,100.0,100.0,8,86.3,7200,800,1000,2.22.0
+yes,0,42,Enigma_3,Attn_Seq2Seq,0.0,54.7,100.0,10,586.4,7200,800,1000,2.22.0
+yes,0,42,Enigma_3,Transformer,11.9048,100.0,100.0,8,132.9,7200,800,1000,2.22.0
