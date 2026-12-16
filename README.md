@@ -1,11 +1,11 @@
 # AI vs. Cryptography Benchmark (v2)
 
-[![CI](https://github.com/<your-account>/ai-cryptanalysis-benchmark/actions/workflows/ci.yml/badge.svg)](https://github.com/<your-account>/ai-cryptanalysis-benchmark/actions/workflows/ci.yml)
+[![CI](https://github.com/peace14tatuya/ai-cryptanalysis-benchmark/actions/workflows/ci.yml/badge.svg)](https://github.com/peace14tatuya/ai-cryptanalysis-benchmark/actions/workflows/ci.yml)
 
 ニューラルネットワークは、暗号文だけを見て平文を当てられるようになるのか。
 古典暗号から現代暗号（簡易RSA）まで6種類の暗号と、4種類のモデルを組み合わせて調べるベンチマークです。
 
-国際会議 CoDIT 2026 で発表した論文
+国際会議 CoDIT 2026 に採択された論文
 **"Exploring the Limits of AI Cryptanalysis with Semantic Discrimination Evaluation: From Enigma to RSA"**
 （[DOI: 10.1109/CoDIT70676.2026.11630745](https://doi.org/10.1109/CoDIT70676.2026.11630745)）の研究時の実装（v1）を、
 **再現できること・検証できること**を目標に作り直したものです。
