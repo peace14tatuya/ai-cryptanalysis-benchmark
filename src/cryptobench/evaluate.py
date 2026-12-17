@@ -57,7 +57,7 @@ def letter_frequencies(y: np.ndarray) -> np.ndarray:
 
 
 def majority_letter_accuracy(y_train: np.ndarray, y_test: np.ndarray) -> float:
-    """比較用：どの位置でも「訓練データで一番多い文字」（英語なら e）と答えたときの文字正解率（%）。
+    """どの位置でも「訓練データで一番多い文字」（英語なら e）と答える比較用モデルの文字正解率（%）。
 
     モデルの文字正解率がこれを超えていなければ、暗号を解いているとは言えない。
     """

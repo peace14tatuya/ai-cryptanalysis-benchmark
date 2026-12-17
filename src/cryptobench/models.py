@@ -1,8 +1,8 @@
 """4種類のニューラルネットワーク。構造（層の種類と大きさ）はv1と同じ。
 
-v1からの変更点:
+v1から変えたのは次の2点。
 1. 入力側の語彙数を引数にした（v2のRSAの暗号文は語彙数が29になるため）。
-2. Transformerの位置埋め込みを、モデルの中で学習される層（PositionEmbedding）にした。
+2. Transformerの位置埋め込みをモデルの中で学習される層（PositionEmbedding）にした。
    v1の `layers.Embedding(input_len, 64)(tf.range(input_len))` という書き方では、
    位置埋め込みがモデルの層として登録されず、学習されない固定の乱数になっていた。
    （TensorFlow 2.22 / Keras 3 で、学習対象の重みに含まれないことを確認）

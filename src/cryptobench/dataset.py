@@ -1,7 +1,7 @@
 """コーパスの読み込みと、学習・テスト用データの作成。
 
-v1からの変更点:
-- 暗号化に使う乱数を、サンプルごとに「シード・用途・番号」から決める。
+v1から変えたのは次の2点。
+- 暗号化に使う乱数をサンプルごとに「シード・用途・番号」から決める。
   → 何度実行しても、同じサンプルには同じ鍵（エニグマの初期位置など）が使われる。
 - 並列処理（ProcessPoolExecutor）をやめて、順番に処理する。
   → 乱数の管理が単純になり、エラーも握りつぶさずにそのまま表に出る。
@@ -64,7 +64,7 @@ def split_corpus(text: str, train_ratio: float) -> tuple[str, str]:
 
 
 def make_windows(text: str, seq_len: int, max_windows: int | None = None) -> list[str]:
-    """seq_len 文字の窓を、半分（stride）ずつずらしながら切り出す。"""
+    """seq_len 文字の窓を半分（stride）ずつずらしながら切り出す。"""
     stride = seq_len // 2
     windows = []
     for i in range(0, len(text) - seq_len, stride):

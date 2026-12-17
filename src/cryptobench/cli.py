@@ -5,10 +5,10 @@
   python -m cryptobench --ciphers Vigenere --models CNN Transformer
   python -m cryptobench --runs 3                     # v1 のコードと同じ規模で3回実行
 
-v1からの流れの変更:
+v1から実行の流れを次のように変えた。
 - 1回の実行ごとにシードを決め、Python・NumPy・TensorFlowの乱数をすべて固定する。
 - 暗号ごとにデータを1回だけ作り、同じデータで4つのモデルを比べる。
-- EarlyStopping の判断には、テストデータではなく検証データを使う。
+- EarlyStopping の判断にはテストデータではなく検証データを使う。
 - --runs で複数回実行し、平均と標準偏差を出す。
 """
 
@@ -90,7 +90,7 @@ def run_one(args, run: int, seed: int, train_text: str, test_text: str) -> list[
 
         # 識別タスクで使うサンプルの組。4つのモデルで同じ組を使う。
         idx, fake = choose_pairs(len(y_test), args.disc_samples, np.random.default_rng(seed))
-        # 比較用：スペースの位置を写すだけで何も復号しないモデルの識別精度
+        # スペースの位置を写すだけで何も復号しない比較用モデルの識別精度
         if cipher.tokens_per_char == 1:
             base_probs = space_baseline_probs(x_test[idx], letter_frequencies(y_train))
             baseline = discrimination_accuracy(base_probs, y_test[idx], y_test[fake])
